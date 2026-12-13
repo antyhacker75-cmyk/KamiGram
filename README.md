@@ -14,7 +14,6 @@ KamiGram's modifications, toggleable from the chat menu → Extraordikami:
 
 - **Show Deleted Messages** — messages deleted for everyone stay in the chat with a `DELETED` label instead of disappearing. Kept messages survive restarts. Your own *delete for me* still deletes normally.
 - **Show User ID in Profile** — the profile header shows `@username` and the numeric ID immediately on open.
-- **10 Telegram accounts** — supports up to ten simultaneously signed-in accounts with the built-in account switcher and per-account data.
 
 Always on, not toggleable:
 
